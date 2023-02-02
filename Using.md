@@ -19,6 +19,11 @@ CryptoUtils-0.2.1.jar
 
 ## Run
 
+To start, just run java with the -jar parameter:
+```
+$ java -jar CryptoUtils-0.2.1.jar
+```
+
 If you see the error "java.lang.UnsupportedClassVersionError" you should change the JVM version to a newer one in the system or run directly from the desired version (for example, 19):
 ```
 $ /usr/lib/jvm/java-19-openjdk/bin/java -jar CryptoUtils-0.2.1.jar
