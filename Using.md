@@ -23,3 +23,7 @@ If you see the error "java.lang.UnsupportedClassVersionError" you should change 
 ```
 $ /usr/lib/jvm/java-19-openjdk/bin/java -jar CryptoUtils-0.2.1.jar
 ```
+
+***
+
+After launching the program, you will immediately see a list of commands. Some of them are described in more detail [here](https://github.com/isKONSTANTIN/CryptoUtils/wiki/Commands)
