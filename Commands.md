@@ -1,3 +1,5 @@
+## All Commands List
+
 ### Cryptocurrencies
 
 ```
