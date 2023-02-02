@@ -1,5 +1,3 @@
-# Using CryptoUtils
-
 To run, you need Java version 17 and higher
 
 ## Download
